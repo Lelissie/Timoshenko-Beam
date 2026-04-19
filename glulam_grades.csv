@@ -1,0 +1,9 @@
+code,display,type,fb,fv,E,G,kappa
+GL24c,GL24c (EU),Combined,24.0,3.5,11000,650,1.2
+GL24h,GL24h (EU),Homogeneous,24.0,3.5,11500,650,1.2
+GL28c,GL28c (EU),Combined,28.0,3.5,12500,650,1.2
+GL28h,GL28h (EU),Homogeneous,28.0,3.5,12600,650,1.2
+GL30c,GL30c (EU),Combined,30.0,3.5,13000,650,1.2
+GL30h,GL30h (EU),Homogeneous,30.0,3.5,13600,650,1.2
+GL32c,GL32c (EU),Combined,32.0,3.5,13500,650,1.2
+GL32h,GL32h (EU),Homogeneous,32.0,3.5,14200,650,1.2
